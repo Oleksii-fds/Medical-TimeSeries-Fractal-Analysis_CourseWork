@@ -1,2 +1,4 @@
-# Medical-TimeSeries-Fractal-Analysis_CourseWork
-Medical Time Series Fractal Analysis Coursework
+# Курсова робота
+**Тема:** Інформаційна технологія аналізу медичних часових рядів на основі фрактальних методів.
+
+**Виконав:** Федус Олексій, група ПМІ-32.
